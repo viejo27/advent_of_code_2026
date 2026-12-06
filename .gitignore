@@ -1,0 +1,5 @@
+test
+
+# Entradas de Advent of Code (no se publican)
+d*/data*.txt
+d*/example*.txt
